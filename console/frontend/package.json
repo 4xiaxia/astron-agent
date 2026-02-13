@@ -61,7 +61,7 @@
     "localforage": "^1.10.0",
     "lodash": "4.17.21",
     "lottie-react": "2.4.0",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.1.1",
     "markdown-it-link-attributes": "^4.0.1",
     "md5": "2.3.0",
     "monaco-editor": "0.52.0",
